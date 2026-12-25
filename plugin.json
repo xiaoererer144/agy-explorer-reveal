@@ -1,0 +1,15 @@
+{
+  "name": "explorer-reveal",
+  "displayName": "文件管理器一键直达",
+  "version": "1.0.0",
+  "author": "xiaoererer144",
+  "homepage": "https://github.com/xiaoererer144/agy-explorer-reveal",
+  "repository": "https://github.com/xiaoererer144/agy-explorer-reveal",
+  "description": "在 Antigravity 聊天中为本地文件与目录生成零网页直达链接，点击直接唤起 Windows 文件管理器并高亮选中目标，支持单窗口复用、同目录复用与每次新开三种模式。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开文件管理器窗口复用模式设置面板",
+    "把文件管理器打开方式切换为同目录复用",
+    "检查并修复 agyreveal 原生协议注册状态"
+  ]
+}

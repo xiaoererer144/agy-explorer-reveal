@@ -1,0 +1,16 @@
+# Runtime local secrets & user preferences (auto-generated on install)
+scripts/token.txt
+scripts/config.json
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
+.idea/
